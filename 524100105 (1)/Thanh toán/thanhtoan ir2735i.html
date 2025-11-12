@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="../Media/logo photocopy.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanh Toán Đơn Hàng</title>
+    <link rel="stylesheet" href="../css/dinhdang.css">
+    <link rel="stylesheet" href="../CSS/photocopy.css">
+    <link rel="stylesheet" href="../css/thanhtoan.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="../trangchu.html"><img src="../Media/logo photocopy.png" alt="Ảnh logo" class="kichthuocanh"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../trangchu.html">Trang Chủ</a></li>
+                <li><a href="../sanpham.html">Sản Phẩm</a></li>
+                <li><a href="../uudai.html">Ưu đãi</a></li>
+                <li><a href="../lienhe.html">Liên Hệ</a></li>
+            </ul>
+        </nav>
+        <div class="actions">
+            <a href="../dangnhap.html" style="margin-right: 15px;">Tài Khoản</a>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Tìm kiếm máy...">
+                <button id="searchButton"><i class="fas fa-search"></i></button>
+                <div id="searchResults" class="search-results"></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="checkout-page">
+        <h1>🛒 Thanh Toán Đơn Hàng</h1>
+        
+        <div class="checkout-container">
+            <section class="shipping-info">
+                <h2>1. Thông tin Vận chuyển</h2>
+                <form id="checkoutForm">
+                    <label for="fullName">Họ và Tên:</label>
+                    <input type="text" id="fullName" name="fullName" required>
+
+                    <label for="phone">Số Điện Thoại:</label>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="address">Địa Chỉ Nhận Hàng:</label>
+                    <input type="text" id="address" name="address" required>
+
+                    <h2>2. Phương thức Thanh toán</h2>
+                    <div class="payment-methods">
+                        <div class="payment-option">
+                            <input type="radio" id="cod" name="paymentMethod" value="cod" checked>
+                            <label for="cod">Thanh toán khi nhận hàng (COD)</label>
+                        </div>
+                        <div class="payment-option">
+                            <input type="radio" id="bankTransfer" name="paymentMethod" value="bankTransfer">
+                            <label for="bankTransfer">Chuyển khoản Ngân hàng</label>
+                        </div>
+                    </div>
+
+                    <h2>3. Ghi chú</h2>
+                    <textarea id="note" name="note" rows="4" placeholder="Ghi chú về đơn hàng (ví dụ: giờ nhận hàng mong muốn)"></textarea>
+                </form>
+            </section>
+
+            <section class="order-summary">
+                <h2>Tóm tắt Đơn hàng</h2>
+                <div class="cart-items">
+                    <div class="item">
+                        <p>Máy Photocopy Canon IR2735i+Mực+Chân kê (A3/A4/ In/ Copy/ Scan/ Đảo mặt/ ADF/ USB/ LAN/ WIFI)</p>
+                        <p>Số lượng: x 1</p>
+                        <p>Giá: 134.890.000 đ</p>
+                    </div>
+                    </div>
+
+                <div class="summary-details">
+                    <p>Tạm tính: <span>134.890.000 đ</span></p>
+                    <p>Phí Vận chuyển: <span>Miễn phí</span></p>
+                    <hr>
+                    <p class="total-price">Tổng cộng: <span class="final-total">134.890.000 đ</span></p>
+                </div>
+                
+                <button type="submit" form="checkoutForm" class="confirm-button">HOÀN TẤT ĐẶT HÀNG</button>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Thông Tin</h3>
+                <ul>
+                    <li><a href="https://www.phucanh.vn/gioi-thieu">Về Công Ty</a></li>
+                    <li><a href="https://exactitudeconsultancy.com/vi/reports/36941/copier-market/">Thị Trường</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Hỗ Trợ Khách Hàng</h3>
+                <ul>
+                    <li><a href="#">Câu Hỏi Thường Gặp</a></li>
+                    <li><a href="#">Chính Sách Đổi Trả</a></li>
+                    <li><a href="#">Theo Dõi Đơn Hàng</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Liên Hệ</h3>
+                <p>Địa chỉ: Vương Quốc Hiệu</p>
+                <p>Email: chickenmama2006@gmail.com</p>
+                <p>Điện thoại: 0886617706</p>
+            </div>
+            <div class="footer-section social">
+                <h3>Theo Dõi Chúng Tôi</h3>
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+        <div class="footer-bottom kieu1">
+            <p>"Máy tốt - Dịch vụ tận tâm - Khách hàng an tâm"</p>
+        </div></footer>
+</body>
+</html>

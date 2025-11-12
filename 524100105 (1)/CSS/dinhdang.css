@@ -1,0 +1,477 @@
+.bome{
+    display:flex;}
+.kichthuocanh{
+    width: 70px ; 
+    height: 65px  ;
+    border-radius: 30px ;
+
+  }
+.kieu1{
+    font-size: 17pt;
+    font-weight: bold;
+    font-style: italic;
+}
+.button1 {
+    display: inline-block;
+    background-color: #333;
+    color: #fff;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    border-radius: 3px;
+}
+.kieu2{
+    font-style: italic;
+    color:dark;
+    
+
+}
+.kieu3{
+    font-weight: bold;
+    font-style: italic;
+    color:dark;
+}
+.search-container {
+    display: flex;
+    align-items: center;
+    position: relative; 
+}
+
+#searchInput {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px;
+    font-size: 1em;
+    flex-grow: 1; 
+    outline: none; 
+}
+
+#searchButton {
+    background-color: #b8860b; 
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+#searchButton:hover {
+    background-color: #966f33; 
+}
+
+
+.search-results {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-top: none;
+    border-radius: 0 0 5px 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 10; 
+    display: none; 
+    max-height: 200px; 
+    overflow-y: auto; 
+    padding: 10px;
+}
+
+.search-results a {
+    display: block;
+    padding: 8px 0;
+    text-decoration: none;
+    color: #333;
+    border-bottom: 1px solid #eee;
+}
+
+.search-results a:last-child {
+    border-bottom: none;
+}
+
+.search-results .no-results {
+    color: #777;
+}
+.login-container {
+    width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.login-container h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #444;
+}
+
+.form-group input[type="text"],
+.form-group input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1em;
+    outline: none;
+}
+
+.login-button {
+    background-color: #b8860b; 
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+.login-button:hover {
+    background-color: #966f33; 
+}
+
+.error-message {
+    color: red;
+    margin-top: 10px;
+}
+
+.signup-link {
+    margin-top: 20px;
+    color: #777;
+}
+
+.signup-link a {
+    color: #b8860b;
+    text-decoration: none;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+/* --- Định dạng chung cho form Đăng nhập/Đăng ký --- */
+
+.auth-wrapper {
+    display: flex;             /* Bật Flexbox để căn 2 cột */
+    justify-content: center;   /* Căn giữa 2 form */
+    gap: 3rem;                 /* Khoảng cách giữa 2 form */
+    padding: 3rem 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;           /* Cho phép xuống dòng trên màn hình nhỏ */
+}
+
+.form-card {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    width: 100%;               /* Chiếm toàn bộ chiều rộng ban đầu */
+    max-width: 450px;          /* Giới hạn chiều rộng tối đa */
+}
+
+.form-card h2 {
+    text-align: center;
+    color: #02165d;
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box; /* Quan trọng để padding không làm tràn width */
+}
+
+.login-container .button, 
+.register-container .button {
+    width: 100%;
+    margin-top: 1rem;
+    text-align: center;
+    /* Sử dụng màu nổi bật cho nút đăng ký (primary) */
+    background-color: #007bff; 
+}
+
+.register-container .button.primary:hover {
+    background-color: #0056b3; 
+}
+
+.switch-link {
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+}
+
+/* Tinh chỉnh cho màn hình nhỏ */
+@media (max-width: 900px) {
+    .auth-wrapper {
+        gap: 2rem;
+        flex-direction: column; /* Xếp chồng 2 form trên màn hình hẹp */
+        align-items: center;    /* Căn giữa 2 form khi xếp chồng */
+    }
+}
+/* --- Định dạng cho Trang Liên Hệ --- */
+
+.contact-content {
+    display: flex;
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+    gap: 3rem;
+}
+
+.contact-info-form {
+    flex: 1; /* Chiếm 1 phần */
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.contact-map {
+    flex: 1; /* Chiếm 1 phần */
+}
+
+/* Định dạng Form Liên Hệ */
+.contact-form-card {
+    background-color: #f9f9f9;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.form-group label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input, 
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-bottom: 1rem;
+}
+
+/* Thông tin chi tiết */
+.info-details {
+    padding: 20px 0;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.info-icon {
+    font-size: 1.5rem;
+    margin-right: 15px;
+    line-height: 1;
+    color: #007bff; /* Màu xanh nổi bật */
+}
+
+/* Tinh chỉnh Responsive */
+@media (max-width: 900px) {
+    .contact-content {
+        flex-direction: column; /* Xếp chồng các phần trên màn hình nhỏ */
+        padding: 0 1rem;
+    }
+    .contact-map {
+        margin-top: 2rem;
+    }
+}
+/* --- CSS cho Trang Ưu Đãi (uudai.html) --- */
+
+.promotions-section {
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+}
+
+.promo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 cột cho các card trên */
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.promo-card {
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.promo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 10px;
+}
+
+.promo-icon {
+    font-size: 2rem;
+    margin-right: 15px;
+    line-height: 1;
+}
+
+.card-header h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #02165d;
+}
+
+.card-body {
+    flex-grow: 1;
+    margin-bottom: 15px;
+}
+
+.card-body p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.card-body .details {
+    font-size: 0.85rem;
+    color: #6c757d;
+    margin: 5px 0;
+}
+
+.promo-button {
+    text-align: center;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: auto; /* Đẩy nút xuống cuối */
+    transition: background-color 0.2s;
+}
+
+.promo-button:hover {
+    background-color: #0056b3;
+}
+
+/* Card Trả Góp 0% chiếm toàn bộ chiều rộng */
+.wide-card {
+    grid-column: 1 / -1; /* Chiếm cả 3 cột */
+    margin-top: 1rem; 
+    align-items: center;
+    text-align: center;
+}
+.wide-card .card-header {
+    border-bottom: none;
+    justify-content: center;
+    padding-bottom: 0;
+}
+.wide-card .card-body {
+    max-width: 700px;
+    margin: 0 auto 15px auto;
+}
+.wide-card .promo-button {
+    max-width: 300px; /* Giới hạn độ rộng nút */
+    margin: 15px auto 0 auto;
+}
+
+
+/* Responsive cho màn hình nhỏ */
+@media (max-width: 992px) {
+    .promo-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 cột trên iPad */
+    }
+}
+
+@media (max-width: 768px) {
+    .promo-grid {
+        grid-template-columns: 1fr; /* 1 cột trên điện thoại */
+    }
+    .wide-card {
+        grid-column: 1;
+    }
+}
+/* --- CSS cho Khu vực tìm kiếm trong Main (dangnhap.html) --- */
+
+.search-section {
+    max-width: 800px;
+    margin: 3rem auto 2rem auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f7f7f7;
+}
+
+.search-form-center {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.search-form-center input {
+    flex-grow: 1;
+    max-width: 500px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.search-form-center .button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.search-form-center .button:hover {
+    background-color: #0056b3;
+}

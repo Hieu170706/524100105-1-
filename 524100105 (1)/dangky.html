@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <link rel="icon" type="image/png" href="Media/logo photocopy.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Ký Tài Khoản - Photocopy machine</title>
+    <link rel="stylesheet" href="css/photocopy.css">
+    <link rel="stylesheet" href="css/dinhdang.css">
+</head>
+<body>
+    <header>
+    <div class="logo">
+        <a href="#"><img src="Media/logo photocopy.png" alt="ảnh logologo" class="kichthuocanh" ></a>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="trangchu.html">Trang Chủ</a></li>
+            <li><a href="sanpham.html">Sản Phẩm</a></li>
+            <li><a href="uudai.html">Ưu đãi</a></li>
+            <li><a href="lienhe.html">Liên Hệ</a></li>
+        </ul>
+    </nav>
+    <div class="actions">
+        
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Tìm kiếm máy...">
+            <button id="searchButton"><i class="fas fa-search"></i></button>
+            <div id="searchResults" class="search-results">
+            </div>
+        </div>
+    </div>
+</header>
+
+    <main>
+        <section class="hero" style="padding: 3rem 1rem;">
+            <div class="hero-content">
+                <h1>Tạo Tài Khoản Mới</h1>
+                <p>Đăng ký để nhận ưu đãi và trải nghiệm dịch vụ tốt nhất.</p>
+            </div>
+        </section>
+        
+        <div class="auth-wrapper" style="justify-content: center;"> 
+            <div class="form-card register-container" style="max-width: 500px;">
+                <h2>Đăng ký tài khoản</h2>
+                <form id="registerForm">
+                    <div class="form-group">
+                        <label for="regName">Họ và Tên:</label>
+                        <input type="text" id="regName" name="regName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regEmail">Email:</label>
+                        <input type="email" id="regEmail" name="regEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regPassword">Mật khẩu:</label>
+                        <input type="password" id="regPassword" name="regPassword" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">Xác nhận Mật khẩu:</label>
+                        <input type="password" id="confirmPassword" name="confirmPassword" required>
+                    </div>
+                    <button type="submit" class="button" style="background-color: #007bff;">Đăng ký</button>
+                </form>
+                <p class="switch-link">Đã có tài khoản? <a href="dangnhap.html">Đăng nhập</a></p>
+            </div>
+        </div>
+    </main><br>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section"><h3>Thông Tin</h3><ul><li><a href="https://www.phucanh.vn/gioi-thieu">Về Công Ty</a></li><li><a href="https://exactitudeconsultancy.com/vi/reports/36941/copier-market/">Thị trường </a></li></ul></div>
+            <div class="footer-section"><h3>Hỗ Trợ Khách Hàng</h3><ul><li><a href="#">Câu Hỏi Thường Gặp</a></li><li><a href="#">Chính Sách Đổi Trả</a></li><li><a href="#">Theo Dõi Đơn Hàng</a></li></ul></div>
+            <div class="footer-section"><h3>Liên Hệ</h3><p>Địa chỉ: Vương Quốc Hiệu </p><p>Email: chickenmama2006@gmail.com </p><p>Điện thoại: 0886617706 </p></div>
+            <div class="footer-section social"><h3>Theo Dõi Chúng Tôi</h3><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">Twitter</a></div>
+        </div>
+        <div class="footer-bottom kieu1" ><p>"Máy tốt - Dịch vụ tận tâm - Khách hàng an tâm"</p></div>
+    </footer>
+</body>
+</html>

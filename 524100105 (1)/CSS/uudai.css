@@ -1,0 +1,81 @@
+ /* --- Định dạng cho trang Ưu đãi --- */
+
+/* Container chứa các ưu đãi */
+.promotions {
+    padding: 2rem;
+    max-width: 1200px; /* Giới hạn chiều rộng tối đa của nội dung */
+    margin: 0 auto; /* Căn giữa container trên màn hình */
+}
+
+/* Container chứa Grid */
+.deal-grid {
+    display: grid;
+    /* Tạo lưới với các cột có chiều rộng tối thiểu 280px */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem; /* Khoảng cách giữa các thẻ ưu đãi */
+    margin-top: 2rem;
+}
+
+.deal-item {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    text-align: left;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-top: 5px solid #007bff; /* Điểm nhấn màu xanh */
+    height: 100%; /* Giúp các thẻ ưu đãi đồng đều chiều cao */
+    display: flex;
+    flex-direction: column; /* Sắp xếp nội dung theo chiều dọc */
+}
+
+.deal-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+.deal-icon {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    line-height: 1;
+}
+
+.deal-item h3 {
+    font-size: 1.4rem;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 0.8rem;
+    min-height: 40px;
+}
+
+.deal-item p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 1.5rem;
+    flex-grow: 1; /* Đẩy phần tử tiếp theo (deal-meta và button) xuống dưới */
+}
+
+.deal-meta {
+    font-size: 0.85rem;
+    color: #888;
+    border-top: 1px dashed #eee;
+    padding-top: 10px;
+    margin-bottom: 15px;
+}
+
+.deal-meta span {
+    display: block;
+}
+
+/* Áp dụng cho nút trong phần ưu đãi */
+.deal-item .button {
+    width: 100%; /* Bắt buộc để nút chiếm hết chiều rộng thẻ */
+    text-align: center;
+    margin-top: auto; /* Đẩy nút xuống dưới cùng */
+}
+
+/* Thêm hiệu ứng hover */
+.deal-item .button:hover {
+    background-color: #0056b3;
+}
